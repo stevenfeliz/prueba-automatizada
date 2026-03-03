@@ -1,0 +1,11 @@
+CONCLUSIONES DE LA PRUEBA TÉCNICA - DEVSU
+
+1. Robustez de la Suite: Se implementó un flujo E2E completo en Demoblaze que no solo valida la funcionalidad principal de compra, sino que también captura el estado visual del sitio en cada paso crítico mediante integraciones con Allure para facilitar el debugging.
+
+2. Pruebas de API: La suite de API cubre de manera eficiente los endpoints de autenticación, validando respuestas JSON y códigos de estado, asegurando que el backend responda correctamente tanto a entradas válidas como inválidas (errores controlados).
+
+3. Mantenibilidad: El uso de TypeScript y una configuración clara en tsconfig.json permite que el proyecto sea escalable y fácil de entender para otros desarrolladores.
+
+4. Reportabilidad: La integración con Allure proporciona una visibilidad de alto nivel sobre el éxito de las pruebas, permitiendo identificar fallos rápidamente a través de trazas y capturas de pantalla automáticas.
+
+5. Estabilidad: Las pruebas fueron diseñadas para manejar asincronía y diálogos del navegador (alertas) de forma nativa con Playwright, reduciendo la fragilidad de los tests.

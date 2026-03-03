@@ -1,0 +1,23 @@
+{
+  "name": "prueba-tecnica-devsus",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "allure-server": "npx allure serve allure-results",
+    "generate-allure-single-file": "npx allure generate --single-file --clean -o allure-report allure-results  && allure open ./allure-report",
+    "generate-allure": "npx allure generate --clean -o allure-report allure-results  && allure open ./allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3",
+    "allure-playwright": "^3.5.0"
+  },
+  "dependencies": {
+    "allure-commandline": "^2.37.0"
+  }
+}
